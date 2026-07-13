@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Syed Sibte Hassan Shah 👋
 
-<!--
-**sibte-dev/sibte-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Automation Specialist & n8n Workflow Engineer — I build agentic AI systems, RAG pipelines, and automated recruitment workflows for global teams.
 
-Here are some ideas to get you started:
+## What I do
+International Recruiter turned automation builder. I design n8n workflows (self-hosted, Docker) that combine AI sourcing, agentic multi-agent systems, and RAG to streamline high-volume, cross-border hiring pipelines — while staying compliant with EU AI Act / GDPR standards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working on
+- 🔧 n8n automation pipelines for recruitment & candidate sourcing
+- 🤝 B2B partnerships in AI voice synthesis (ElevenLabs) and global HR compliance (Deel)
+- 🌍 UNITAR Youth Ambassador (Asia-Pacific) — AI ethics & governance advocacy
+
+## Core stack
+`n8n` · `LangChain` · `IBM watsonx` · `Node.js` · `Playwright` · `PostgreSQL` · `REST APIs`
+
+## Reach me
+- LinkedIn: [syed-sibte-hassan-shah](https://www.linkedin.com/in/syed-sibte-hassan-shah-63b214371)
